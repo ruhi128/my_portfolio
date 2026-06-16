@@ -1,7 +1,12 @@
+import Navbar from "@/components/Navbar";
+import Hero from "@/sections/Hero";
+ 
 export default function Home() {
   return (
-    <main className="min-h-screen flex items-center justify-center">
-      <h1 className="text-4xl font-bold text-blue-600">Hello, Portfolio!</h1>
+    <main>
+      <Navbar />
+      <Hero />
     </main>
   );
 }
+  

@@ -51,7 +51,7 @@ export default function Achievements() {
             </p>
           </div>
           <a
-            href="https://leetcode.com/your-username"
+            href="https://leetcode.com/RuhiPatil/"
             target="_blank"
             rel="noopener noreferrer"
             className="font-mono text-xs font-medium px-4 py-2 border border-[var(--pine)] text-[var(--pine)] hover:bg-[var(--pine)] hover:text-[var(--paper)] transition-colors whitespace-nowrap"

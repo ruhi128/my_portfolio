@@ -7,6 +7,7 @@ const skills = {
 
 const stats = [
   { value: "9.118", label: "CGPA" },
+  { value: "5+", label: "Projects" },
   { value: "40+", label: "LeetCode solved" },
   { value: "2027", label: "Graduating" },
 ];

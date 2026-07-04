@@ -7,8 +7,7 @@ const skills = {
 
 const stats = [
   { value: "9.118", label: "CGPA" },
-  { value: "4", label: "Projects shipped" },
-  { value: "25", label: "LeetCode solved" },
+  { value: "40+", label: "LeetCode solved" },
   { value: "2027", label: "Graduating" },
 ];
 
@@ -30,19 +29,19 @@ export default function About() {
               <p>
                 I&apos;m a 4th-year Computer Engineering student at Usha Mittal
                 Institute of Technology (SNDT), pursuing a minor in Embedded
-                Systems, with a current GPA of 9.118.
+                Systems, with a current CGPA of 9.118.
               </p>
               <p>
                 I&apos;m skilled in web and app development, object-oriented
                 programming, and data structures &amp; algorithms. I&apos;ve
-                built full-stack web applications and an Android app, and I&apos;m
+                built full-stack web applications, and I&apos;m
                 currently sharpening my problem-solving skills on LeetCode
                 alongside my project work.
               </p>
               <p>
-                I&apos;m detail-oriented and analytical, and I enjoy taking a
-                project from idea to a fully working product across the stack
-                — frontend, backend, and database.
+                I&apos;m detail-oriented and I enjoy taking a project from 
+                idea to a fully working product across the stack — frontend, 
+                backend, and database.
               </p>
             </div>
 
@@ -80,7 +79,7 @@ export default function About() {
             <div className="space-y-4">
               <div className="border-l-2 border-[var(--pine)] pl-4">
                 <p className="font-medium text-[var(--ink)] text-sm">Usha Mittal Institute of Technology, SNDT</p>
-                <p className="text-xs text-[var(--caption)] font-mono mt-0.5">B.Tech, Computer Engineering · 2023–2027</p>
+                <p className="text-xs text-[var(--caption)] font-mono mt-0.5">B.Tech, Computer Engineering  · 2023–2027</p>
                 <p className="text-xs text-[var(--caption)] font-mono">GPA: 9.118</p>
               </div>
               <div className="border-l-2 border-[var(--hairline)] pl-4">

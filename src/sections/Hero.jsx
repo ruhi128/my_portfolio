@@ -68,7 +68,7 @@ export default function Hero() {
             Ruhi Patil
           </h1>
           <p className="text-[var(--ink-soft)] max-w-md mx-auto leading-relaxed mb-8">
-            Building full-stack web and Android applications, one project at a time.
+            Building web applications, one project at a time.
             Currently sharpening DSA fundamentals alongside.
           </p>
 

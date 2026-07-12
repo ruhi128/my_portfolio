@@ -1,6 +1,6 @@
 const skills = {
   Languages: ["C", "C++", "Java", "Python", "SQL"],
-  Frontend: ["React.js", "HTML", "CSS", "JavaScript", "Tailwind CSS"],
+  Frontend: ["React.js", "HTML", "CSS",  "Tailwind CSS"],
   Backend: ["Node.js", "Express.js"],
   "Tools & Frameworks": ["VS Code", "GitHub", "Postman"],
 };
@@ -8,7 +8,7 @@ const skills = {
 const stats = [
   { value: "9.118", label: "CGPA" },
   { value: "5+", label: "Projects" },
-  { value: "40+", label: "LeetCode solved" },
+  { value: "60+", label: "LeetCode solved" },
   { value: "2027", label: "Graduating" },
 ];
 
@@ -28,9 +28,9 @@ export default function About() {
             </h2>
             <div className="space-y-4 text-[var(--ink-soft)] leading-relaxed">
               <p>
-                I&apos;m a 4th-year Computer Engineering student at Usha Mittal
+                Final-year Computer Engineering student at Usha Mittal
                 Institute of Technology (SNDT), pursuing a minor in Embedded
-                Systems, with a current CGPA of 9.118.
+                Systems. Current GPA: <strong className="text-[var(--ink)]">9.118</strong>.
               </p>
               <p>
                 I&apos;m skilled in web and app development, object-oriented
@@ -78,15 +78,31 @@ export default function About() {
 
             <p className="font-mono text-xs text-[var(--caption)] uppercase tracking-wider mb-4">education.log</p>
             <div className="space-y-4">
-              <div className="border-l-2 border-[var(--pine)] pl-4">
-                <p className="font-medium text-[var(--ink)] text-sm">Usha Mittal Institute of Technology, SNDT</p>
-                <p className="text-xs text-[var(--caption)] font-mono mt-0.5">B.Tech, Computer Engineering  · 2023–2027</p>
-                <p className="text-xs text-[var(--caption)] font-mono">GPA: 9.118</p>
+              <div className="flex gap-4">
+                <div className="w-0.5 bg-[var(--pine)] flex-shrink-0 mt-1" />
+                <div>
+                  <p className="font-semibold text-[var(--ink)]">Usha Mittal Institute of Technology, SNDT</p>
+                  <p className="mono text-xs text-[var(--caption)] mt-0.5">B.Tech Computer Engineering · 2023–2027</p>
+                  <p className="text-xs text-[var(--caption)] font-mono">GPA: 9.118 </p>
+                  <p className="mono text-xs text-[var(--caption)]">Minor in Embedded Systems</p>
+                </div>
               </div>
               <div className="border-l-2 border-[var(--hairline)] pl-4">
                 <p className="font-medium text-[var(--ink)] text-sm">Don Bosco, Navi Mumbai</p>
                 <p className="text-xs text-[var(--caption)] font-mono mt-0.5">CBSE HSC, PCM · 2020–2022</p>
-                <p className="text-xs text-[var(--caption)] font-mono">81.2%</p>
+                <p className="text-xs text-[var(--caption)] font-mono">Percentage: 81.2%</p>
+              </div>
+              {/* Coursework */}
+              <div className="mt-8">
+                <p className="mono text-[11px] text-[var(--caption)] uppercase tracking-widest mb-3">relevant coursework</p>
+                <div className="flex flex-wrap gap-2">
+                  {["Data Structures & Algorithms", "DBMS", "Object-Oriented Programming",
+                    "Operating Systems", "Computer Networks"].map(c => (
+                    <span key={c} className="mono text-xs border border-[var(--hairline)] text-[var(--ink-soft)] px-2.5 py-1">
+                      {c}
+                    </span>
+                  ))}
+                </div>
               </div>
             </div>
           </div>

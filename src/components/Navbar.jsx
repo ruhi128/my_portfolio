@@ -40,7 +40,7 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="/RuhiPatil_Resume.pdf"
+            href="/Ruhi_Patil_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="ml-2 font-mono text-sm font-medium px-4 py-1.5 border border-[var(--ink)] text-[var(--ink)] hover:bg-[var(--ink)] hover:text-[var(--paper)] transition-colors"
@@ -75,7 +75,7 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="/RuhiPatil_Resume.pdf"
+            href="/Ruhi_Patil_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="font-mono text-sm font-medium mt-2 text-center py-2 border border-[var(--ink)] text-[var(--ink)]"

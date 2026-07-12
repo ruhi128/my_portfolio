@@ -56,7 +56,7 @@ export default function Contact() {
               <a href="https://linkedin.com/in/ruhi-patil-220315291" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-[var(--ink-soft)] hover:text-[var(--pine)] transition-colors">
                 <span className="text-[var(--caption)]">linkedin</span>
                 <span className="text-[var(--hairline)]">/</span>
-                ruhi-patil
+                ruhipatil
               </a>
               <a href="https://github.com/ruhi128" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-[var(--ink-soft)] hover:text-[var(--pine)] transition-colors">
                 <span className="text-[var(--caption)]">github</span>

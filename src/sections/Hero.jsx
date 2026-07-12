@@ -2,9 +2,9 @@
 import { useEffect, useState } from "react";
 
 const lines = [
-  { prompt: "whoami", output: "Ruhi Patil - Developer" },
-  { prompt: "cat status.txt", output: "4th-year Computer Engineering student, Open to internships" },
-  { prompt: "ls skills/", output: "C · C++ · Java  · SQL " },
+  { prompt: "whoami", output:  "Ruhi Patil "              },
+  { prompt: "cat degree.txt", output: "B.Tech Computer Engineering · UMIT SNDT"        },
+  { prompt: "cat status.txt", output: "Final-year · Seeking SWE internship"            },
 ];
 
 export default function Hero() {
